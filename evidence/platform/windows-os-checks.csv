@@ -1,0 +1,10 @@
+﻿version;state;archive;install;pip_check;jpeg_test;site_checks;pip_packages;syft_python_packages;pip_not_syft;syft_not_pip;prior_python_package_set_matches;syft_version;windows_packages_before;windows_packages_after;windows_packages_equal;windows_os_build_equal;windows_hotfixes_equal;windows_updates_before;windows_updates_after;windows_update_set_equal;windows_os_snapshot_equal
+6.3;W63;Wagtail-Windows-20261213-224533-701560.zip;OK;OK;OK;NOT_RUN;33;33;0;0;True;1.57.2;333;333;True;True;True;0;0;True;True
+6.4;W64;Wagtail-Windows-20261213-224905-350311.zip;OK;OK;OK;NOT_RUN;33;33;0;0;True;1.57.2;333;333;True;True;True;0;0;True;True
+7.0;W70;Wagtail-Windows-20261213-225247-779446.zip;OK;OK;OK;NOT_RUN;33;33;0;0;True;1.57.2;333;333;True;True;True;0;0;True;True
+7.1;W71;Wagtail-Windows-20261213-225642-055171.zip;OK;OK;OK;NOT_RUN;33;33;0;0;True;1.57.2;333;333;True;True;True;0;0;True;True
+7.2;W72;Wagtail-Windows-20261213-230032-519493.zip;OK;OK;OK;NOT_RUN;34;34;0;0;True;1.57.2;333;333;True;True;True;0;0;True;True
+7.3;W73;Wagtail-Windows-20261213-230426-858096.zip;OK;OK;OK;NOT_RUN;34;35;0;1;True;1.57.2;333;333;True;True;True;0;0;True;True
+7.4;W74;Wagtail-Windows-20261213-230828-688794.zip;OK;OK;OK;NOT_RUN;34;34;0;0;True;1.57.2;333;333;True;True;True;0;0;True;True
+8.0;W80;Wagtail-Windows-20261213-231231-114072.zip;OK;OK;OK;NOT_RUN;40;40;0;0;True;1.57.2;333;333;True;True;True;0;0;True;True
+8.1;W81;Wagtail-Windows-20261213-223802-195048.zip;OK;OK;OK;NOT_RUN;40;40;0;0;True;1.57.2;333;333;True;True;True;0;0;True;True

@@ -1,0 +1,5 @@
+﻿platform,phase,wagtail,raw_matches,all_groups,installed_groups,without_template_raw_matches,without_template_groups,functional_checks_passed
+Linux,before,7.3,34,18,17,17,17,4/4
+Linux,after,7.3.1,32,18,15,15,15,4/4
+Windows,before,7.3,34,18,17,17,17,4/4
+Windows,after,7.3.1,32,18,15,15,15,4/4

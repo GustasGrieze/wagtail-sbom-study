@@ -1,0 +1,760 @@
+{
+  "same_results_on_both_platforms": true,
+  "results": {
+    "Windows": {
+      "before": {
+        "wagtail": "7.3",
+        "raw_matches": 34,
+        "all_groups": 18,
+        "installed_groups": 17,
+        "without_template_raw_matches": 17,
+        "without_template_groups": 17,
+        "all_ids": [
+          [
+            "wagtail",
+            "CVE-2026-123819"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125105"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125106"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-25517"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28222"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28223"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44197"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44198"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44199"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44200"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44201"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54259"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54260"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54261"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54262"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54263"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-55468"
+          ],
+          [
+            "wagtail",
+            "GHSA-c2xx-cjmh-9q8f"
+          ]
+        ],
+        "installed_ids": [
+          [
+            "wagtail",
+            "CVE-2026-123819"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125105"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125106"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28222"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28223"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44197"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44198"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44199"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44200"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44201"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54259"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54260"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54261"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54262"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54263"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-55468"
+          ],
+          [
+            "wagtail",
+            "GHSA-c2xx-cjmh-9q8f"
+          ]
+        ],
+        "template_only_ids": [
+          [
+            "wagtail",
+            "CVE-2026-25517"
+          ]
+        ]
+      },
+      "after": {
+        "wagtail": "7.3.1",
+        "raw_matches": 32,
+        "all_groups": 18,
+        "installed_groups": 15,
+        "without_template_raw_matches": 15,
+        "without_template_groups": 15,
+        "all_ids": [
+          [
+            "wagtail",
+            "CVE-2026-123819"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125105"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125106"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-25517"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28222"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28223"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44197"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44198"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44199"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44200"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44201"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54259"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54260"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54261"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54262"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54263"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-55468"
+          ],
+          [
+            "wagtail",
+            "GHSA-c2xx-cjmh-9q8f"
+          ]
+        ],
+        "installed_ids": [
+          [
+            "wagtail",
+            "CVE-2026-123819"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125105"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125106"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44197"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44198"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44199"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44200"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44201"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54259"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54260"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54261"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54262"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54263"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-55468"
+          ],
+          [
+            "wagtail",
+            "GHSA-c2xx-cjmh-9q8f"
+          ]
+        ],
+        "template_only_ids": [
+          [
+            "wagtail",
+            "CVE-2026-25517"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28222"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28223"
+          ]
+        ]
+      },
+      "removed_installed_groups": [
+        [
+          "wagtail",
+          "CVE-2026-28222"
+        ],
+        [
+          "wagtail",
+          "CVE-2026-28223"
+        ]
+      ],
+      "added_installed_groups": []
+    },
+    "Linux": {
+      "before": {
+        "wagtail": "7.3",
+        "raw_matches": 34,
+        "all_groups": 18,
+        "installed_groups": 17,
+        "without_template_raw_matches": 17,
+        "without_template_groups": 17,
+        "all_ids": [
+          [
+            "wagtail",
+            "CVE-2026-123819"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125105"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125106"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-25517"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28222"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28223"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44197"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44198"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44199"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44200"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44201"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54259"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54260"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54261"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54262"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54263"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-55468"
+          ],
+          [
+            "wagtail",
+            "GHSA-c2xx-cjmh-9q8f"
+          ]
+        ],
+        "installed_ids": [
+          [
+            "wagtail",
+            "CVE-2026-123819"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125105"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125106"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28222"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28223"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44197"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44198"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44199"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44200"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44201"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54259"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54260"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54261"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54262"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54263"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-55468"
+          ],
+          [
+            "wagtail",
+            "GHSA-c2xx-cjmh-9q8f"
+          ]
+        ],
+        "template_only_ids": [
+          [
+            "wagtail",
+            "CVE-2026-25517"
+          ]
+        ]
+      },
+      "after": {
+        "wagtail": "7.3.1",
+        "raw_matches": 32,
+        "all_groups": 18,
+        "installed_groups": 15,
+        "without_template_raw_matches": 15,
+        "without_template_groups": 15,
+        "all_ids": [
+          [
+            "wagtail",
+            "CVE-2026-123819"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125105"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125106"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-25517"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28222"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28223"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44197"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44198"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44199"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44200"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44201"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54259"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54260"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54261"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54262"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54263"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-55468"
+          ],
+          [
+            "wagtail",
+            "GHSA-c2xx-cjmh-9q8f"
+          ]
+        ],
+        "installed_ids": [
+          [
+            "wagtail",
+            "CVE-2026-123819"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125105"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-125106"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44197"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44198"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44199"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44200"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-44201"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54259"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54260"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54261"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54262"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-54263"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-55468"
+          ],
+          [
+            "wagtail",
+            "GHSA-c2xx-cjmh-9q8f"
+          ]
+        ],
+        "template_only_ids": [
+          [
+            "wagtail",
+            "CVE-2026-25517"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28222"
+          ],
+          [
+            "wagtail",
+            "CVE-2026-28223"
+          ]
+        ]
+      },
+      "removed_installed_groups": [
+        [
+          "wagtail",
+          "CVE-2026-28222"
+        ],
+        [
+          "wagtail",
+          "CVE-2026-28223"
+        ]
+      ],
+      "added_installed_groups": []
+    }
+  },
+  "windows_functional_checks": {
+    "before": {
+      "homepage_status": 200,
+      "admin_redirect_status": 302,
+      "admin_redirect_url": "/admin/login/?next=/admin/",
+      "publication": {
+        "previous_live_revision": null,
+        "new_live_revision": 1,
+        "created_revision": 1,
+        "distinct_title": true,
+        "via": "internal Python API"
+      },
+      "image_rendition": [
+        20,
+        20
+      ]
+    },
+    "after": {
+      "homepage_status": 200,
+      "admin_redirect_status": 302,
+      "admin_redirect_url": "/admin/login/?next=/admin/",
+      "publication": {
+        "previous_live_revision": 1,
+        "new_live_revision": 2,
+        "created_revision": 2,
+        "distinct_title": true,
+        "via": "internal Python API"
+      },
+      "image_rendition": [
+        20,
+        20
+      ]
+    }
+  },
+  "windows_installed_package_count": 34,
+  "windows_graph_comparison": {
+    "added_packages": [],
+    "removed_packages": [],
+    "version_changes": [
+      {
+        "package": "wagtail",
+        "before": "7.3",
+        "after": "7.3.1"
+      }
+    ],
+    "added_relationships": [],
+    "removed_relationships": [],
+    "removed_constraints": [
+      [
+        "wagtail",
+        "django-tasks",
+        "<0.12,>=0.9"
+      ],
+      [
+        "wagtail",
+        "modelsearch",
+        "<1.2,>=1.1"
+      ]
+    ],
+    "added_constraints": [
+      [
+        "wagtail",
+        "django-tasks",
+        "<0.13,>=0.9"
+      ],
+      [
+        "wagtail",
+        "modelsearch",
+        "<1.3,>=1.1"
+      ]
+    ]
+  },
+  "windows_template_locations": {
+    "before": [
+      "/wagtail/project_template/requirements.txt"
+    ],
+    "after": [
+      "/wagtail/project_template/requirements.txt"
+    ]
+  },
+  "baseline_matches_previous_windows_7_3": true,
+  "windows_original_archive_hashes_match_previous_run": true,
+  "patch_wheel_hash_matches_linux": true,
+  "db_verification": {
+    "before_sha256": "3c09391f8749f005aa0e672230d9fd051610e7941a1c2b3ee2a32cb5b1cd61ac",
+    "after_sha256": "3c09391f8749f005aa0e672230d9fd051610e7941a1c2b3ee2a32cb5b1cd61ac",
+    "database_built_utc": "2026-12-11T06:24:32Z",
+    "grype": "0.122.1",
+    "input_archive_sha256": "232c5659943ba62b689b14a3feaa1f7e6a995454e8d08bde1b9d07c2fe661041",
+    "input_files_verified": 38,
+    "scans": [
+      "before",
+      "before-without-template",
+      "after",
+      "after-without-template"
+    ]
+  }
+}

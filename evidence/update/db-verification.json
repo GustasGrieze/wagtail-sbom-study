@@ -1,0 +1,14 @@
+{
+  "before_sha256": "3c09391f8749f005aa0e672230d9fd051610e7941a1c2b3ee2a32cb5b1cd61ac",
+  "after_sha256": "3c09391f8749f005aa0e672230d9fd051610e7941a1c2b3ee2a32cb5b1cd61ac",
+  "database_built_utc": "2026-12-11T06:24:32Z",
+  "grype": "0.122.1",
+  "input_archive_sha256": "232c5659943ba62b689b14a3feaa1f7e6a995454e8d08bde1b9d07c2fe661041",
+  "input_files_verified": 38,
+  "scans": [
+    "before",
+    "before-without-template",
+    "after",
+    "after-without-template"
+  ]
+}

@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use these scripts or results, please cite this repository at the commit used."
+title: "Wagtail SBOM Study: Research Code and Evidence"
+type: software
+authors:
+  - family-names: "Griežė"
+    given-names: "Gustas"
