@@ -1,0 +1,1704 @@
+{
+    "os":  {
+               "edition":  "CoreSingleLanguage",
+               "display_version":  "26H2",
+               "build":  "26300",
+               "ubr":  10251,
+               "architecture":  "AMD64"
+           },
+    "packages":  [
+                     {
+                         "PackageName":  "Microsoft-OneCore-ApplicationModel-Sync-Desktop-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-OneCore-ApplicationModel-Sync-Desktop-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-OneCore-ApplicationModel-Sync-Desktop-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-OneCore-ApplicationModel-Sync-Desktop-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-OneCore-DeveloperMode-Desktop-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-OneCore-DeveloperMode-Desktop-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-OneCore-DeveloperMode-Desktop-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-OneCore-DeveloperMode-Desktop-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-WebDriver-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-WebDriver-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-WebDriver-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-WebDriver-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.10251",
+                         "State":  "Installed",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.10251",
+                         "State":  "Installed",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Intel-E1i68x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Intel-E1i68x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Intel-E1i68x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Intel-E1i68x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Intel-E2f68-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Intel-E2f68-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Intel-E2f68-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Intel-E2f68-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Realtek-Rtcx21x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Realtek-Rtcx21x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Realtek-Rtcx21x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Realtek-Rtcx21x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Vmware-Vmxnet3-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Vmware-Vmxnet3-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Vmware-Vmxnet3-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Ethernet-Client-Vmware-Vmxnet3-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-FodMetadata-Package~31bf3856ad364e35~amd64~~10.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  2
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-FodMetadataServicing-Desktop-CompDB-Package~31bf3856ad364e35~amd64~~10.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  2
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-FodMetadataServicing-Desktop-Metadata-Package~31bf3856ad364e35~amd64~~10.0.26100.1",
+                         "State":  "Superseded",
+                         "ReleaseType":  2
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-FodMetadataServicing-Desktop-Metadata-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  2
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-FodMetadataServicing-Desktop-Metadata-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  2
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-FodMetadataServicing-Desktop-Metadata-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  2
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-FodMetadataServicing-Desktop-Metadata-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  2
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Foundation-Package~31bf3856ad364e35~amd64~~10.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  9
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Hello-Face-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Hello-Face-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Hello-Face-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Hello-Face-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~~11.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~~11.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~~11.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~~11.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~en-US~11.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~en-US~11.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~en-US~11.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~en-US~11.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~lt-LT~11.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Basic-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Basic-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Basic-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Basic-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Basic-lt-lt-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Basic-lt-lt-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Basic-lt-lt-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Basic-lt-lt-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Handwriting-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Handwriting-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Handwriting-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Handwriting-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-OCR-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-OCR-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-OCR-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-OCR-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Speech-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Speech-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Speech-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-Speech-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Licenses-Core-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  2
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Licenses-Core-Package~31bf3856ad364e35~amd64~~10.0.26100.8037",
+                         "State":  "Installed",
+                         "ReleaseType":  2
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Licenses-Core-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Licenses-Core-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.8117",
+                         "State":  "Installed",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Licenses-Core-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Licenses-Core-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.8117",
+                         "State":  "Installed",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Licenses-Professional-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  2
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Licenses-Professional-Package~31bf3856ad364e35~amd64~~10.0.26100.8037",
+                         "State":  "Installed",
+                         "ReleaseType":  2
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Licenses-Professional-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Licenses-Professional-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.8117",
+                         "State":  "Installed",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Licenses-Professional-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Licenses-Professional-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.8117",
+                         "State":  "Installed",
+                         "ReleaseType":  8
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~en-US~10.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~lt-LT~10.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-NetFx3-OnDemand-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-NetFx3-OnDemand-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-NetFx3-OnDemand-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-NetFx3-OnDemand-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~en-US~10.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Notepad-System-FoD-Package~31bf3856ad364e35~wow64~lt-LT~10.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~en-US~10.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~lt-LT~10.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Printing-WFS-FoD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~en-US~10.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~lt-LT~10.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-TabletPCMath-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-TabletPCMath-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-TabletPCMath-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-TabletPCMath-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~lt-LT~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~en-US~10.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~lt-LT~10.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wallpaper-Content-Extended-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wallpaper-Content-Extended-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wallpaper-Content-Extended-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wallpaper-Content-Extended-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Broadcom-Bcmpciedhd63-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Broadcom-Bcmpciedhd63-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Broadcom-Bcmpciedhd63-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Broadcom-Bcmpciedhd63-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63a-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63a-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63a-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63a-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63al-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63al-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63al-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63al-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwbw02-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwbw02-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwbw02-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwbw02-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwew00-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwew00-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwew00-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwew00-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwew01-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwew01-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwew01-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwew01-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwlv64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwlv64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwlv64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwlv64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwns64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwns64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwns64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwns64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwsw00-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwsw00-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwsw00-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwsw00-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw02-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw02-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw02-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw02-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw04-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw04-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw04-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw04-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw06-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw06-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw06-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw06-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw08-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw08-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw08-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw08-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw10-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw10-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw10-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Intel-Netwtw10-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Marvel-Mrvlpcie8897-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Marvel-Mrvlpcie8897-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Marvel-Mrvlpcie8897-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Marvel-Mrvlpcie8897-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Qualcomm-Athw8x-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Qualcomm-Athw8x-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Qualcomm-Athw8x-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Qualcomm-Athw8x-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Qualcomm-Athwnx-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Qualcomm-Athwnx-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Qualcomm-Athwnx-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Qualcomm-Athwnx-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Qualcomm-Qcamain10x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Qualcomm-Qcamain10x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Qualcomm-Qcamain10x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Qualcomm-Qcamain10x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Ralink-Netr28x-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Ralink-Netr28x-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Ralink-Netr28x-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Ralink-Netr28x-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl8187se-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl8187se-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl8187se-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl8187se-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl8192se-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl8192se-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl8192se-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl8192se-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl819xp-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl819xp-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl819xp-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl819xp-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl85n64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl85n64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl85n64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtl85n64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtwlane01-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtwlane01-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtwlane01-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtwlane01-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtwlane13-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtwlane13-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtwlane13-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtwlane13-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtwlane-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtwlane-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtwlane-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-Wifi-Client-Realtek-Rtwlane-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~en-US~10.0.26100.1",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "OpenSSH-Client-Package~31bf3856ad364e35~amd64~~10.0.26100.10248",
+                         "State":  "Installed",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "OpenSSH-Client-Package~31bf3856ad364e35~amd64~~10.0.26100.1742",
+                         "State":  "Staged",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "OpenSSH-Client-Package~31bf3856ad364e35~amd64~~10.0.26100.9711",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "OpenSSH-Client-Package~31bf3856ad364e35~amd64~~10.0.26100.9974",
+                         "State":  "Superseded",
+                         "ReleaseType":  14
+                     },
+                     {
+                         "PackageName":  "Package_for_DotNetRollup_481~31bf3856ad364e35~amd64~~10.0.10008.1",
+                         "State":  "Superseded",
+                         "ReleaseType":  6
+                     },
+                     {
+                         "PackageName":  "Package_for_DotNetRollup_481~31bf3856ad364e35~amd64~~10.0.10011.1",
+                         "State":  "Installed",
+                         "ReleaseType":  6
+                     },
+                     {
+                         "PackageName":  "Package_for_DotNetRollup_481~31bf3856ad364e35~amd64~~10.0.9363.1",
+                         "State":  "Superseded",
+                         "ReleaseType":  6
+                     },
+                     {
+                         "PackageName":  "Package_for_KB5054156~31bf3856ad364e35~amd64~~26100.6717.1.4",
+                         "State":  "Installed",
+                         "ReleaseType":  6
+                     },
+                     {
+                         "PackageName":  "Package_for_KB5121794~31bf3856ad364e35~amd64~~26100.9544.1.2",
+                         "State":  "Installed",
+                         "ReleaseType":  6
+                     },
+                     {
+                         "PackageName":  "Package_for_RollupFix~31bf3856ad364e35~amd64~~26100.10251.1.1",
+                         "State":  "Installed",
+                         "ReleaseType":  4
+                     },
+                     {
+                         "PackageName":  "Package_for_RollupFix~31bf3856ad364e35~amd64~~26100.1742.1.10",
+                         "State":  "Staged",
+                         "ReleaseType":  4
+                     },
+                     {
+                         "PackageName":  "Package_for_RollupFix~31bf3856ad364e35~amd64~~26100.9711.1.30",
+                         "State":  "Superseded",
+                         "ReleaseType":  4
+                     },
+                     {
+                         "PackageName":  "Package_for_RollupFix~31bf3856ad364e35~amd64~~26100.9974.1.23",
+                         "State":  "Superseded",
+                         "ReleaseType":  4
+                     },
+                     {
+                         "PackageName":  "Package_for_ServicingStack_10248~31bf3856ad364e35~amd64~~26100.10248.1.15",
+                         "State":  "Installed",
+                         "ReleaseType":  4
+                     },
+                     {
+                         "PackageName":  "Package_for_ServicingStack_9971~31bf3856ad364e35~amd64~~26100.9971.1.11",
+                         "State":  "Installed",
+                         "ReleaseType":  4
+                     }
+                 ],
+    "hotfixes":  [
+                     {
+                         "HotFixID":  "KB5054156"
+                     },
+                     {
+                         "HotFixID":  "KB5121794"
+                     },
+                     {
+                         "HotFixID":  "KB5132688"
+                     },
+                     {
+                         "HotFixID":  "KB5135565"
+                     },
+                     {
+                         "HotFixID":  "KB5137299"
+                     },
+                     {
+                         "HotFixID":  "KB5143579"
+                     }
+                 ],
+    "updates":  {
+                    "status":  "OK",
+                    "unit":  "applicable_missing_update",
+                    "catalog_sha256":  "2dc9bdec63d0b404164a9121cc67c61729bdea8296777137381948d4d227a3e7",
+                    "items":  [
+
+                              ]
+                }
+}

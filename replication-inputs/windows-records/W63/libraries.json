@@ -1,0 +1,147 @@
+{
+  "native_files": {
+    "Pillow": {
+      "version": "11.3.0",
+      "files": [
+        {
+          "record_path": "PIL/_avif.cp313-win_amd64.pyd",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\PIL\\_avif.cp313-win_amd64.pyd",
+          "sha256": "2c62dbbfce93329525050dc285ab364e41ae5ab326261157d412b59c3f219240"
+        },
+        {
+          "record_path": "PIL/_imaging.cp313-win_amd64.pyd",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\PIL\\_imaging.cp313-win_amd64.pyd",
+          "sha256": "010808cd1eb564aeaee8ba65ab2e20ae07f9bd9cbab8dba1d88931bc6842de0f"
+        },
+        {
+          "record_path": "PIL/_imagingcms.cp313-win_amd64.pyd",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\PIL\\_imagingcms.cp313-win_amd64.pyd",
+          "sha256": "9d313ca0cb90ff5a05ce72703d890a8d705b41383ef1498d9237439799b96069"
+        },
+        {
+          "record_path": "PIL/_imagingft.cp313-win_amd64.pyd",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\PIL\\_imagingft.cp313-win_amd64.pyd",
+          "sha256": "c830239b96cc467ba4c8e3f398f96fa803c2566b7fa6c7155f19ff1c6fcd991d"
+        },
+        {
+          "record_path": "PIL/_imagingmath.cp313-win_amd64.pyd",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\PIL\\_imagingmath.cp313-win_amd64.pyd",
+          "sha256": "40316ab828ad316f653209d7ce3e0d97ebb036cbb39e57f613175be1e61dbd6b"
+        },
+        {
+          "record_path": "PIL/_imagingmorph.cp313-win_amd64.pyd",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\PIL\\_imagingmorph.cp313-win_amd64.pyd",
+          "sha256": "a9a03f45fe820a7470a21fda14916662aa5afda852ba620fa40eebfac5b40f81"
+        },
+        {
+          "record_path": "PIL/_imagingtk.cp313-win_amd64.pyd",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\PIL\\_imagingtk.cp313-win_amd64.pyd",
+          "sha256": "9692ce9e060664728729c4932ea406701d8c736314a9f7c6a219bc77ba4db454"
+        },
+        {
+          "record_path": "PIL/_webp.cp313-win_amd64.pyd",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\PIL\\_webp.cp313-win_amd64.pyd",
+          "sha256": "dc5e8013d815c0a4346787cf40f5a7738231009bf80e86d955186caacf920bba"
+        }
+      ]
+    },
+    "pillow-heif": {
+      "version": "1.8.1",
+      "files": [
+        {
+          "record_path": "_pillow_heif.cp313-win_amd64.pyd",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\_pillow_heif.cp313-win_amd64.pyd",
+          "sha256": "198e1449a260d9b4d0ce036c61fae525eb2c18ee10abf1d4402cf32c684cf2ad"
+        },
+        {
+          "record_path": "libde265-0-da04b6b2448c39c0b7f218769dedb2f1.dll",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\libde265-0-da04b6b2448c39c0b7f218769dedb2f1.dll",
+          "sha256": "41b02f2431e2fa6b268957eb9872b84feafce8f279611772cb4809e09f7a2645"
+        },
+        {
+          "record_path": "libgcc_s_seh-1-60817ff87b1fa8e35c12cd1a333734a3.dll",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\libgcc_s_seh-1-60817ff87b1fa8e35c12cd1a333734a3.dll",
+          "sha256": "cf4e3bf58021159dc25a76b6cbee77e6403e756688937476a575203d1715cc5c"
+        },
+        {
+          "record_path": "libheif-18c57b017b404cb1ef96dee8a6eef027.dll",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\libheif-18c57b017b404cb1ef96dee8a6eef027.dll",
+          "sha256": "180d93f1f5f8954ebca2d5d67ca06efa0dd0d3629e4bbfe0f9f18e985db0e176"
+        },
+        {
+          "record_path": "libstdc++-6-e4d43a335d57132a6ec3004cece76b4f.dll",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\libstdc++-6-e4d43a335d57132a6ec3004cece76b4f.dll",
+          "sha256": "815e046ec8ccf046c637abe6c718d3e0f608540bb4792207248296791edebfe9"
+        },
+        {
+          "record_path": "libwinpthread-1-71c5c74678606753e0a2f79ceb8c68f9.dll",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\libwinpthread-1-71c5c74678606753e0a2f79ceb8c68f9.dll",
+          "sha256": "71c5c74678606753e0a2f79ceb8c68f928e6bb679163b0341c9e2d568a9c9360"
+        },
+        {
+          "record_path": "libx265-217-276e7d75772a32bd086b54d54e01fd11.dll",
+          "installed_path": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\libx265-217-276e7d75772a32bd086b54d54e01fd11.dll",
+          "sha256": "44df67a67937277dc37c1fab3424c756ce3afd29ed55191f81234242048b2e59"
+        }
+      ]
+    },
+    "Willow": {
+      "version": "1.12.0",
+      "files": []
+    }
+  },
+  "image_extension": "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\PIL\\_imaging.cp313-win_amd64.pyd",
+  "declared_dependencies": null,
+  "jpeg_codec": "8.0",
+  "new_modules_on_import": [
+    "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\PIL\\_imaging.cp313-win_amd64.pyd",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\DLLs\\_elementtree.pyd",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\DLLs\\_socket.pyd",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\DLLs\\pyexpat.pyd",
+    "C:\\WINDOWS\\SYSTEM32\\IPHLPAPI.DLL"
+  ],
+  "new_modules_on_jpeg": [
+    "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\PIL\\_imagingmath.cp313-win_amd64.pyd"
+  ],
+  "all_loaded_after_jpeg": [
+    "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\PIL\\_imaging.cp313-win_amd64.pyd",
+    "C:\\Users\\study-user\\AppData\\Local\\Temp\\wagtail-study-08cvkn_9\\6.3\\venv\\Lib\\site-packages\\PIL\\_imagingmath.cp313-win_amd64.pyd",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\DLLs\\_bz2.pyd",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\DLLs\\_ctypes.pyd",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\DLLs\\_elementtree.pyd",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\DLLs\\_hashlib.pyd",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\DLLs\\_lzma.pyd",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\DLLs\\_socket.pyd",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\DLLs\\libcrypto-3-x64.dll",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\DLLs\\libffi-8.dll",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\DLLs\\pyexpat.pyd",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\VCRUNTIME140.dll",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\python.exe",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\python3.DLL",
+    "C:\\Users\\study-user\\AppData\\Roaming\\uv\\python\\cpython-3.13.18-windows-x86_64-none\\python313.dll",
+    "C:\\WINDOWS\\SYSTEM32\\IPHLPAPI.DLL",
+    "C:\\WINDOWS\\SYSTEM32\\VERSION.dll",
+    "C:\\WINDOWS\\SYSTEM32\\bcrypt.dll",
+    "C:\\WINDOWS\\SYSTEM32\\ntdll.dll",
+    "C:\\WINDOWS\\System32\\ADVAPI32.dll",
+    "C:\\WINDOWS\\System32\\CRYPT32.dll",
+    "C:\\WINDOWS\\System32\\GDI32.dll",
+    "C:\\WINDOWS\\System32\\IMM32.DLL",
+    "C:\\WINDOWS\\System32\\KERNEL32.DLL",
+    "C:\\WINDOWS\\System32\\KERNELBASE.dll",
+    "C:\\WINDOWS\\System32\\OLEAUT32.dll",
+    "C:\\WINDOWS\\System32\\RPCRT4.dll",
+    "C:\\WINDOWS\\System32\\USER32.dll",
+    "C:\\WINDOWS\\System32\\WS2_32.dll",
+    "C:\\WINDOWS\\System32\\bcryptprimitives.dll",
+    "C:\\WINDOWS\\System32\\combase.dll",
+    "C:\\WINDOWS\\System32\\gdi32full.dll",
+    "C:\\WINDOWS\\System32\\msvcp_win.dll",
+    "C:\\WINDOWS\\System32\\msvcrt.dll",
+    "C:\\WINDOWS\\System32\\ole32.dll",
+    "C:\\WINDOWS\\System32\\psapi.DLL",
+    "C:\\WINDOWS\\System32\\sechost.dll",
+    "C:\\WINDOWS\\System32\\ucrtbase.dll",
+    "C:\\WINDOWS\\System32\\win32u.dll"
+  ]
+}

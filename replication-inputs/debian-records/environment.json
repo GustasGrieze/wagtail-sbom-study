@@ -1,0 +1,99 @@
+{
+  "base_id": "python@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+  "finished_utc": "2026-12-13T21:55:14.474794+00:00",
+  "input": "live PyPI",
+  "kernel": "5.15.146.1-microsoft-standard-WSL2",
+  "machine": "x86_64",
+  "mode": "controlled",
+  "platform": "Debian",
+  "python": "3.13.18 (main, Nov 24 2026, 05:01:16) [GCC 14.2.0]",
+  "python_only": false,
+  "started_utc": "20261213-215208-827406",
+  "states": {
+    "L63": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "L64": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "L70": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "L71": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "L72": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "L73": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "L74": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "L80": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "L81": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "LB": {
+      "os_inventory": "OK"
+    }
+  },
+  "syft_sha256": "17cc40c1e40dbfdeb8c84b6d9928909bceb793f22e8a8023ef408625f1d96ec5"
+}

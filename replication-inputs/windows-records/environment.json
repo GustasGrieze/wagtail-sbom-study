@@ -1,0 +1,93 @@
+{
+  "platform": "Windows",
+  "python": "3.13.18 (main, Dec 11 2026, 14:16:31) [MSC v.1944 64 bit (AMD64)]",
+  "mode": "controlled",
+  "machine": "AMD64",
+  "input": "live PyPI",
+  "states": {
+    "WB": {
+      "os_inventory": "OK"
+    },
+    "W81": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "W63": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "W64": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "W70": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "W71": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "W72": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "W73": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "W74": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    },
+    "W80": {
+      "install": "OK",
+      "jpeg_probe": "OK",
+      "os_inventory": "OK",
+      "pip_check": "OK",
+      "resolution": "OK",
+      "sbom": "OK",
+      "site": "NOT_RUN"
+    }
+  }
+}

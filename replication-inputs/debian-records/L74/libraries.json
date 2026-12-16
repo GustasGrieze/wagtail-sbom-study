@@ -1,0 +1,231 @@
+{
+  "native_files": {
+    "Pillow": {
+      "version": "13.0.0",
+      "files": [
+        {
+          "record_path": "PIL/_avif.cpython-313-x86_64-linux-gnu.so",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/PIL/_avif.cpython-313-x86_64-linux-gnu.so",
+          "sha256": "f1426a708f1a8bb0d628699273aa6880f59ada4cce51c18402b172c1981b4c1c"
+        },
+        {
+          "record_path": "PIL/_imaging.cpython-313-x86_64-linux-gnu.so",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/PIL/_imaging.cpython-313-x86_64-linux-gnu.so",
+          "sha256": "aa20bb5fab466c4db237ad073a363318709a4b6f4bde820f64504b0af6ed0f7c"
+        },
+        {
+          "record_path": "PIL/_imagingcms.cpython-313-x86_64-linux-gnu.so",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/PIL/_imagingcms.cpython-313-x86_64-linux-gnu.so",
+          "sha256": "3d778f43bc8ee2b228b3873b9755a2b13a8bd0d51f43fb0d7ef8f61b6ce551bb"
+        },
+        {
+          "record_path": "PIL/_imagingft.cpython-313-x86_64-linux-gnu.so",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/PIL/_imagingft.cpython-313-x86_64-linux-gnu.so",
+          "sha256": "ce658b476c3173b41ea8953830f55de41932dc5eaa1704c14e34a4f255788626"
+        },
+        {
+          "record_path": "PIL/_imagingmath.cpython-313-x86_64-linux-gnu.so",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/PIL/_imagingmath.cpython-313-x86_64-linux-gnu.so",
+          "sha256": "cf21beac4c82e19474e429889201d9febb8688bd4e88795134b3600d04dbe2e8"
+        },
+        {
+          "record_path": "PIL/_imagingmorph.cpython-313-x86_64-linux-gnu.so",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/PIL/_imagingmorph.cpython-313-x86_64-linux-gnu.so",
+          "sha256": "9d16da72ab9057ab22295f692d6a2c36bd67a7ab35b8225e1c9ed99bad9b9222"
+        },
+        {
+          "record_path": "PIL/_imagingtk.cpython-313-x86_64-linux-gnu.so",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/PIL/_imagingtk.cpython-313-x86_64-linux-gnu.so",
+          "sha256": "e008ad389b405e5be3815a4d141c3e4bc34a442ff09d47f48c0e094a49e25ffe"
+        },
+        {
+          "record_path": "PIL/_webp.cpython-313-x86_64-linux-gnu.so",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/PIL/_webp.cpython-313-x86_64-linux-gnu.so",
+          "sha256": "482648d1e6b1dd76dec2d605fd96b91af419a4d6d7059d96085294b2da0e9c61"
+        },
+        {
+          "record_path": "pillow.libs/libXau-154567c4.so.6.0.0",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libXau-154567c4.so.6.0.0",
+          "sha256": "8b5a93469805d3550471766696d4755f05bc6ca0587f22c03037ca7d12545c8b"
+        },
+        {
+          "record_path": "pillow.libs/libavif-c6062d5f.so.16.4.2",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libavif-c6062d5f.so.16.4.2",
+          "sha256": "d12ec0b696860b292114b130ecac6082fc75c198c1b4fa57b26089e9b0a7eb6a"
+        },
+        {
+          "record_path": "pillow.libs/libbrotlicommon-53534446.so.1.2.0",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libbrotlicommon-53534446.so.1.2.0",
+          "sha256": "72c1ab487e4bd44c906336747bf1926cbf5f164f9d05e0b4fd18b7d8d113b7fe"
+        },
+        {
+          "record_path": "pillow.libs/libbrotlidec-7e5462ba.so.1.2.0",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libbrotlidec-7e5462ba.so.1.2.0",
+          "sha256": "1b497acc3d8d8e1fc286088f0c288be7c0c54bf5a8fa94b12b23e54de205d48c"
+        },
+        {
+          "record_path": "pillow.libs/libfreetype-57f805ba.so.6.20.6",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libfreetype-57f805ba.so.6.20.6",
+          "sha256": "5be086dea47fd1c3fadd431ee79fe0b5e5a0c6c38e78f1db55cf2dad17dea430"
+        },
+        {
+          "record_path": "pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0",
+          "sha256": "4a30b9e3a12a72691b70b14945f3e8adaa8c2bc191bd8b706aae6ed0f0fa9fc0"
+        },
+        {
+          "record_path": "pillow.libs/libjpeg-6dc8d115.so.62.4.0",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libjpeg-6dc8d115.so.62.4.0",
+          "sha256": "cc04bc42fd6296e81d24d13955fb95bd829624f6c74105eaf4a7fcf2ce42e048"
+        },
+        {
+          "record_path": "pillow.libs/liblcms2-88eaba2f.so.2.0.19",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/liblcms2-88eaba2f.so.2.0.19",
+          "sha256": "4cf9f69016c7804bcb4fa56f5bbc55640cb1b7196ac7b93ba29ed9df9bd9ff4d"
+        },
+        {
+          "record_path": "pillow.libs/liblzma-de26b416.so.5.8.4",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/liblzma-de26b416.so.5.8.4",
+          "sha256": "ab4d2f260d6777088cc4bd96ce4997a5199d20b94e146a764b02c37d42477ce9"
+        },
+        {
+          "record_path": "pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+          "sha256": "eea7a2058e0f2084d41ba88c561bddc866bd38e74f76b5ca4fccb965e2fb1c24"
+        },
+        {
+          "record_path": "pillow.libs/libpng16-1d1ba958.so.16.58.0",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libpng16-1d1ba958.so.16.58.0",
+          "sha256": "38d5a01026f61afba1bb94698846722840067fc87b2ee9003fe8dcccf1bc155f"
+        },
+        {
+          "record_path": "pillow.libs/libsharpyuv-0066295b.so.0.1.2",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libsharpyuv-0066295b.so.0.1.2",
+          "sha256": "8abd5c39ee3b26330288b2e833d4d9b5d4b5ed4c881649057354df17326b6996"
+        },
+        {
+          "record_path": "pillow.libs/libtiff-20b7e810.so.6.3.0",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libtiff-20b7e810.so.6.3.0",
+          "sha256": "729883f61144533eb3215d405e4daad528a68f89e9a1fccf51e9862819f30020"
+        },
+        {
+          "record_path": "pillow.libs/libwebp-51b0b3f7.so.7.2.0",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libwebp-51b0b3f7.so.7.2.0",
+          "sha256": "6a97159a7c36acacb112618eb74720c97bbab4ecc499a8bfeb495dd726285259"
+        },
+        {
+          "record_path": "pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17",
+          "sha256": "5d728787db553c48c74dccd93d2763ec88234850a5f2f821df11483c8d28d2a7"
+        },
+        {
+          "record_path": "pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2",
+          "sha256": "6bdb41f738f088e7420374d67a4a6523cc4786f340d355d2bf4f124dcf3d5820"
+        },
+        {
+          "record_path": "pillow.libs/libxcb-9065bb12.so.1.1.0",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libxcb-9065bb12.so.1.1.0",
+          "sha256": "f3707868b0b2e78dbdac0994d2977b0ec4303c9c6250f03576b1bd93c42cad63"
+        },
+        {
+          "record_path": "pillow.libs/libzstd-40ad5e7e.so.1.5.7",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libzstd-40ad5e7e.so.1.5.7",
+          "sha256": "95a5af7845018639470635243c36b428f90af32b728804af6d951e7fcb08bbea"
+        }
+      ]
+    },
+    "pillow-heif": {
+      "version": "1.9.0",
+      "files": [
+        {
+          "record_path": "_pillow_heif.cpython-313-x86_64-linux-gnu.so",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/_pillow_heif.cpython-313-x86_64-linux-gnu.so",
+          "sha256": "de792ced1252fa501159d75dcc8d906d3c10b9fbd60df3803a86f8030383ec43"
+        },
+        {
+          "record_path": "pillow_heif.libs/libde265-91206b2b.so.0.2.3",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow_heif.libs/libde265-91206b2b.so.0.2.3",
+          "sha256": "4675f11969823d3035c9d2b36d8d06b821617606da6f82182886a1c8438b4e48"
+        },
+        {
+          "record_path": "pillow_heif.libs/libheif-65decb9a.so.1.23.7",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow_heif.libs/libheif-65decb9a.so.1.23.7",
+          "sha256": "a763189aa1113f41d4d23c88dd67b8e1c13bb5cc710ecd4d707238b861cb845d"
+        },
+        {
+          "record_path": "pillow_heif.libs/libx265-4883ecb5.so.217",
+          "installed_path": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow_heif.libs/libx265-4883ecb5.so.217",
+          "sha256": "b4be99b048721e3f27e79ca819a267651e7213831aeab15d9b0b433381212e74"
+        }
+      ]
+    },
+    "Willow": {
+      "version": "1.12.0",
+      "files": []
+    }
+  },
+  "image_extension": "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/PIL/_imaging.cpython-313-x86_64-linux-gnu.so",
+  "declared_dependencies": null,
+  "jpeg_codec": "6.2",
+  "new_modules_on_import": [
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/PIL/_imaging.cpython-313-x86_64-linux-gnu.so",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libXau-154567c4.so.6.0.0",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libjpeg-6dc8d115.so.62.4.0",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/liblzma-de26b416.so.5.8.4",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libtiff-20b7e810.so.6.3.0",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libxcb-9065bb12.so.1.1.0",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libzstd-40ad5e7e.so.1.5.7",
+    "/usr/lib/x86_64-linux-gnu/libpthread.so.0"
+  ],
+  "new_modules_on_jpeg": [
+    "/usr/local/lib/python3.13/lib-dynload/_decimal.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/array.cpython-313-x86_64-linux-gnu.so"
+  ],
+  "all_loaded_after_jpeg": [
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/bin/python",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/PIL/_imaging.cpython-313-x86_64-linux-gnu.so",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libXau-154567c4.so.6.0.0",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libjpeg-6dc8d115.so.62.4.0",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/liblzma-de26b416.so.5.8.4",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libtiff-20b7e810.so.6.3.0",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libxcb-9065bb12.so.1.1.0",
+    "/tmp/wagtail-study-q0r_2x7r/7.4/venv/lib/python3.13/site-packages/pillow.libs/libzstd-40ad5e7e.so.1.5.7",
+    "/usr/lib/locale/C.utf8/LC_CTYPE",
+    "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache",
+    "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+    "/usr/lib/x86_64-linux-gnu/libbz2.so.1.0.4",
+    "/usr/lib/x86_64-linux-gnu/libc.so.6",
+    "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "/usr/lib/x86_64-linux-gnu/libffi.so.8.1.4",
+    "/usr/lib/x86_64-linux-gnu/liblzma.so.5.8.1",
+    "/usr/lib/x86_64-linux-gnu/libm.so.6",
+    "/usr/lib/x86_64-linux-gnu/libpthread.so.0",
+    "/usr/lib/x86_64-linux-gnu/libz.so.1.3.1",
+    "/usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7",
+    "/usr/local/lib/libpython3.13.so.1.0",
+    "/usr/local/lib/python3.13/lib-dynload/_bisect.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/_blake2.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/_bz2.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/_csv.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/_ctypes.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/_datetime.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/_decimal.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/_hashlib.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/_json.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/_lzma.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/_opcode.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/_posixsubprocess.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/_random.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/_struct.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/array.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/binascii.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/fcntl.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/grp.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/math.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/select.cpython-313-x86_64-linux-gnu.so",
+    "/usr/local/lib/python3.13/lib-dynload/zlib.cpython-313-x86_64-linux-gnu.so"
+  ]
+}
